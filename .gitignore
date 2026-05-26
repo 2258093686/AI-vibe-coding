@@ -21,3 +21,14 @@ rad.json
 *.flf
 #Test results file
 TestResults.xml
+# macOS
+.DS_Store
+
+# Swift / SPM
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserdata
+*.xcuserstate
+build/
+Package.resolved
